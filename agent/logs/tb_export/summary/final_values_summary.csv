@@ -1,0 +1,4 @@
+run,rollout/ep_len_mean,rollout/ep_rew_mean,time/fps,train/approx_kl,train/clip_fraction,train/clip_range,train/entropy_loss,train/explained_variance,train/learning_rate,train/loss,train/policy_gradient_loss,train/value_loss,v2x/mean_latency_ms,v2x/pdr
+v2x_ppo_1,1000.0,778.655579,10.0,0.029278,0.234326,0.2,-13.79915,0.634847,0.0003,-0.090378,-0.014112,12.891456,7.514854,1.0
+v2x_ppo_2,1000.0,775.998413,8.0,0.022247,0.224951,0.2,-13.815298,0.618888,0.0003,-0.04915,-0.011838,13.846082,14.001184,1.0
+v2x_ppo_3,1000.0,777.501221,8.0,0.024262,0.229639,0.2,-13.824661,0.626792,0.0003,-0.105836,-0.013188,12.289981,9.360761,1.0
